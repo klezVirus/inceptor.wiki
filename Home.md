@@ -5,7 +5,7 @@ Inceptor is a template-based PE packer for Windows, designed to help penetration
 # Resources
 
 * [Introduction]()
-* [CLI Reference]()
+* [CLI Reference](https://github.com/klezVirus/inceptor/wiki/CLI-Reference)
 * [Examples by Scenario]()
 * [Template Development]()
 * [Module Development]()
