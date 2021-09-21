@@ -42,7 +42,7 @@ Using this options, it is possible to provide the compiler with a definition fil
 
 #### -e ENCODER, --encoder ENCODER
 
-As outlined in this [whitepaper](), inceptor can use both LD and LI encoders. This option will instruct inceptor to encode the shellcode using 1 or more LD encoders.
+As outlined in this [whitepaper](https://github.com/klezVirus/inceptor/blob/main/slides/Inceptor%20-%20Bypass%20AV-EDR%20solutions%20combining%20well%20known%20techniques.pdf), inceptor can use both LD and LI encoders. This option will instruct inceptor to encode the shellcode using 1 or more LD encoders.
 
 The encoders can be also chained together, like:
 
@@ -204,7 +204,7 @@ When converting a managed DLL, this option can be used to specify the method wit
 
 #### -e ENCODER, --encoder ENCODER
 
-As outlined in this [whitepaper](), inceptor can use both LD and LI encoders. This option will instruct inceptor to encode the shellcode using 1 or more LD encoders.
+As outlined in this [whitepaper](https://github.com/klezVirus/inceptor/blob/main/slides/Inceptor%20-%20Bypass%20AV-EDR%20solutions%20combining%20well%20known%20techniques.pdf), inceptor can use both LD and LI encoders. This option will instruct inceptor to encode the shellcode using 1 or more LD encoders.
 
 The encoders can be also chained together, like:
 
@@ -336,7 +336,7 @@ When converting a managed DLL, this option can be used to specify the method wit
 
 #### -e ENCODER, --encoder ENCODER
 
-As outlined in this [whitepaper](), inceptor can use both LD and LI encoders. This option will instruct inceptor to encode the shellcode using 1 or more LD encoders.
+As outlined in this [whitepaper](https://github.com/klezVirus/inceptor/blob/main/slides/Inceptor%20-%20Bypass%20AV-EDR%20solutions%20combining%20well%20known%20techniques.pdf), inceptor can use both LD and LI encoders. This option will instruct inceptor to encode the shellcode using 1 or more LD encoders.
 
 The encoders can be also chained together, like:
 
